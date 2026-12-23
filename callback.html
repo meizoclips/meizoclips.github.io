@@ -1,0 +1,8 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Meizo Clips – connecting…</title><link rel="stylesheet" href="style.css"></head><body>
+<h1>Connecting…</h1><p id="m">Returning you to the app.</p>
+<script>
+// Nodod TikTok pieslēgšanās kodu atpakaļ privātajam serverim (mājas tīklā / caur VPN)
+var q=location.search;
+if(q.indexOf('code=')>=0||q.indexOf('error=')>=0){location.replace('https://192.168.5.107/tt/callback'+q)}
+else{document.getElementById('m').textContent='Nothing to do here.'}
+</script></body></html>
